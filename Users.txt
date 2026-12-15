@@ -1,0 +1,3 @@
+Admin#//#User#//#admin@example.com#//#0000000000#//#Admin#//#1234#//#-1
+Sara#//#Hassan#//#sara@example.com#//#0100000001#//#Teller1#//#1111#//#3
+Omar#//#Nabil#//#omar@example.com#//#0100000002#//#Teller2#//#2222#//#1

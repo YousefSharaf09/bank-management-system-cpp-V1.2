@@ -1,0 +1,16 @@
+# Build output
+main
+*.dSYM/
+*.o
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Real data kept on this machine only
+local-data-backup/
+
+# Notes not part of the project
+file_management_system_python_guide.md
+TextFiles/
